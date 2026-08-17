@@ -19,9 +19,3 @@ A **API Connect** é uma solução backend RESTful desenvolvida em Node.js e Exp
 ### Pré-requisitos
 Certifique-se de ter o **Node.js** e o **Git** instalados na sua máquina.
 
-### Passo a Passo
-
-1. **Clonar o Repositório:**
-   ```bash
-   git clone [https://github.com/SEU_USUARIO/api-connect-seu-nome-seu-sobrenome.git](https://github.com/SEU_USUARIO/api-connect-seu-nome-seu-sobrenome.git)
-   cd api-connect-seu-nome-seu-sobrenome
